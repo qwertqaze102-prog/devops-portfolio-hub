@@ -91,6 +91,18 @@ mindmap
 - Email: **vavdonin.84@mail.ru**
 - GitHub: **https://github.com/qwertqaze102-prog**
 
+
+## 🚀 Runnable lab (start here if you want live demo)
+
+**[runnable-devops-lab](https://github.com/qwertqaze102-prog/runnable-devops-lab)** — готовые работы, которые поднимаются:
+
+```bash
+# without Docker
+python no-docker/demo_lab.py
+# with Docker
+cd stacks/web-api && docker compose up -d --build
+```
+
 Looking for **DevOps / SRE / Infrastructure / SysAdmin** roles (remote / hybrid).
 
 ## Screenshots / how it looks
@@ -98,3 +110,4 @@ Looking for **DevOps / SRE / Infrastructure / SysAdmin** roles (remote / hybrid)
 > Diagrams above show architecture. Run the stack locally and attach UI screenshots here if needed:
 > - `docs/screenshots/` folder (optional)
 > - keep secrets out of screenshots
+
