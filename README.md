@@ -1,5 +1,50 @@
 # Valentin Avdonin — DevOps Portfolio Hub
 
+
+## Portfolio map
+
+```mermaid
+mindmap
+  root((DevOps Portfolio))
+    Containers
+      Docker LEMP
+      Microservices
+      Kubernetes
+      Helm
+      GitOps
+    Automation
+      Ansible
+      Terraform
+      Jenkins
+      GitLab CI
+    Observability
+      Prometheus
+      Grafana
+      Zabbix
+    Ops scripting
+      Bash
+      PowerShell
+      Python
+      Linux admin
+```
+
+## Badges
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat&logo=gitlab&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=flat&logo=zabbix&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
+
 > **Target stack proof** for employers  
 > Linux · Docker · Kubernetes · Jenkins · GitLab CI · Ansible · Terraform · Prometheus · Grafana · Zabbix · Nginx · Git · Python · Bash · PowerShell
 
@@ -47,3 +92,9 @@
 - GitHub: **https://github.com/qwertqaze102-prog**
 
 Looking for **DevOps / SRE / Infrastructure / SysAdmin** roles (remote / hybrid).
+
+## Screenshots / how it looks
+
+> Diagrams above show architecture. Run the stack locally and attach UI screenshots here if needed:
+> - `docs/screenshots/` folder (optional)
+> - keep secrets out of screenshots
