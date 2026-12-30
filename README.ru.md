@@ -2,7 +2,7 @@
 
 Индекс активных DevOps / SRE / Platform Engineering репозиториев профиля `qwertqaze102-prog`. Все проекты под лицензией MIT и проходят проверку в GitHub Actions.
 
-Сайт: [qwertqaze102-prog.github.io](https://qwertqaze102-prog.github.io) · [English README](README.md)
+Сайт: [devops-1.localhost.cc](https://devops-1.localhost.cc) · [English README](README.md)
 
 ## Платформенные репозитории
 
