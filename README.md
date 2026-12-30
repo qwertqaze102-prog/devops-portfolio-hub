@@ -2,7 +2,7 @@
 
 Index of active DevOps and SRE repositories under `qwertqaze102-prog`. All listed repositories are MIT-licensed and validated in GitHub Actions.
 
-Site: [qwertqaze102-prog.github.io](https://qwertqaze102-prog.github.io)
+Site: [qwertqaze102-prog.github.io](https://qwertqaze102-prog.github.io) · [Русская версия](README.ru.md)
 
 ## Platform repositories
 
