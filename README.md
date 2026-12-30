@@ -28,4 +28,4 @@ Site: [qwertqaze102-prog.github.io](https://qwertqaze102-prog.github.io)
 | [ci-security-baseline](https://github.com/qwertqaze102-prog/ci-security-baseline) | Reusable DevSecOps workflow (Gitleaks, Hadolint, non-root check, Trivy) | [![ci](https://github.com/qwertqaze102-prog/ci-security-baseline/actions/workflows/ci.yml/badge.svg)](https://github.com/qwertqaze102-prog/ci-security-baseline/actions/workflows/ci.yml) |
 | [incident-postmortems-lab](https://github.com/qwertqaze102-prog/incident-postmortems-lab) | Error budget CLI, blameless postmortem template, SEV-2 example, latency runbook | [![ci](https://github.com/qwertqaze102-prog/incident-postmortems-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/qwertqaze102-prog/incident-postmortems-lab/actions/workflows/ci.yml) |
 
-Contact: [vavdonin.84@mail.ru](mailto:vavdonin.84@mail.ru)
+Contact: [vavdonin.84@mail.ru](mailto:vavdonin.84@mail.ru) · Telegram: [@valentin_06](https://t.me/valentin_06)
